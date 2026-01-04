@@ -1,0 +1,30 @@
+/* css External
+    1.tại thư mục gốc của dự án, tạo 1 file có định dạng mở rộng .css
+    2. trong file html, tạo thẻ head
+*/
+.Box {
+    background-color: rgb(182, 87, 19);
+    color: rgb(193, 228, 41);
+}
+.heading-3{
+    color: blue !important;
+}
+.button {
+    height: 40px;min-width: 80px;
+    background-color: indianred;
+    color: aquamarine;
+    /* border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    border-top-left-radius: 10px; */
+    border-radius: 50px 20px 20px 80px;
+}
+.button:hover {
+    background-color: rgb(224, 142, 209);
+    cursor: pointer;
+}
+.button:focus{
+    background-color: lawngreen;
+}
+.button:active{
+    background-color: burlywood;
+}

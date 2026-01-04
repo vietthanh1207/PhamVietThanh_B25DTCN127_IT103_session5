@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./demo.css">
+    <!--internal css : trong file html, trong thẻ head, sử dụng cặp thẻ style để định nghĩa các thẻ style-->
+    <style>
+        *{
+            /* apply giành cho taats cả các thẻ trong trang wed. Hãy dùng để reset css*/
+            font-family: sans-serif;
+        }
+        h1{
+            background-color: aquamarine;
+        }
+        #heading-1{
+            color: rgb(139, 122, 233);
+            text-decoration: underline;
+        }
+        .heading-2{
+            color: forestgreen;
+        }
+        .font-thin {
+            font-weight: 100;
+        }
+        .size-24{
+            font-size: 24px;
+        }
+        
+
+    </style>
+</head>
+<body>
+    <!--inline xss : trong thẻ mở của 1 thẻ html, sử dụng thuộc tính style đếtyle cho các thẻ html-->
+    <h1 style="color: rgb(242, 110, 167);">welcome to Rikkei Educatinon</h1>
+    <h1 id="heading-1">Đây là thẻ tiêu đề 1</h1>
+    <h2 class="heading-2 font-thin size-24">Đây là thẻ tiêu đề 2</h2>
+    <h3 >Đây là thẻ tiêu đề 3</h3>
+    <div class="Box"> Box</div>
+    <h3 class="heading-3">demo về độ ưu tiên trong css</h3>
+    <button class="button">Click me</button>
+</body>
+</html>

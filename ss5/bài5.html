@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      h2 {
+        color: #1e90ff;
+        text-align: center;
+      }
+      form {
+        text-align: center;
+      }
+      input,
+      textarea {
+        border-color: #1e90ff;
+        border-width: 1px;
+      }
+      input[type="submit"] {
+        background-color: #00bfff;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h2>Ý Kiến Phản Hồi tới Nha Sỹ</h2>
+      <form action="">
+        <label for="fullName">Họ và tên:</label>
+        <br />
+        <input
+          type="text"
+          name="fullName"
+          size="23"
+          placeholder="Nhập họ và tên"
+        />
+        <br />
+        <label for="Email">Email:</label>
+        <br />
+        <input
+          type="email"
+          name="Email"
+          size="23"
+          placeholder="Nhập email của bạn"
+        />
+        <br />
+        <label for="feedback">Phàn hồi của bạn:</label>
+        <br />
+        <textarea
+          name="feedback"
+          placeholder="Nhập ý kiến của bạn..."
+          rows="5"
+          cols="25"
+        ></textarea>
+        <br />
+        <input type="submit" value="Gửi ý kiến" />
+      </form>
+    </main>
+  </body>
+</html>
